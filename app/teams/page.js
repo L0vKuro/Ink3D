@@ -274,9 +274,9 @@ const teams = [
   ],
   description: "Welcome to the official home of Oath INC., a competitive esports and content creation organization built on Integrity, Passion, and Dedication. From dominant Call of Duty and CS2 rosters to iRacing podium finishes and top-tier creators, Oath fosters a people-first community driven by relentless effort. Explore our exclusive collection, connect with the squad, and take the Oath.",
   items: [
-    { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/" },
+    { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/Oath Keychain front.png" },
     { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/" },
-    { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", image: "/" },
+    { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", image: "/Oath Coaster Front.png", "/Onsight Coaster side.png"] },
     { name: "CAN LID", price: "$4.00", tag: "CAN LID", images: ["/", "/"] },
     { name: "CLOCK", price: "$40.00", tag: "WALL CLOCK", images: ["/", "/"] },
   ],
