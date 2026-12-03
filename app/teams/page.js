@@ -263,7 +263,7 @@ const teams = [
 {
   id: "oath-inc",
   name: "Oath",
-  logo: "/",
+  logo: "/Oath logo.png",
   color: "#57b3a6",
   socials: [
     { label: "Instagram", icon: "/insta.png", href: "https://instagram.com" },
