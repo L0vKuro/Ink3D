@@ -252,8 +252,9 @@ const teams = [
       label: "X",
       icon: "/twitter logo.png",
       href: "https://x.com/onsightnation",
-    },
- {
+    ],
+  },
+{
   id: "oath-inc",
   name: "Oath",
   logo: "/",
