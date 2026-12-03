@@ -258,6 +258,25 @@ const teams = [
     { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", images: ["/Onsight Lightbox Front.png", "/Onsight Lightbox back.png"] },
     { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", images: ["/Onsight Coaster front.png", "/Onsight Coaster side.png"] },
     { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/Onsight Keychain Front.png" },
+    {
+    id: "Oath INC",
+    name: "Oath",
+    logo: "/",
+    color: "57b3a6",
+    socials: [
+      { label: "Instagram", icon: "/insta.png", href: "https://www.instagram.com/earnyourmedal" },
+      { label: "X", icon: "/twitter icon.png", href: "https://x.com/TaketheOathGG" },
+      { label: "TikTok", icon: "/", href: "https://www.tiktok.com/@oathinc" },
+      { label: "Youtube", icon: "/", href: "https://www.youtube.com/@TakeTheOathGG" },
+      { label: "Discord", icon: "/discord.png", href: "https://discord.gg/E5xk8CK4zB" },
+    ],
+    description:"Welcome to the official home of EYM, a competitive gaming brand built for the relentless. Rooted deep in the esports scene, EYM represents grit, tactical dominance, and a unified community of gamers who play to win. Explore our exclusive lineups, connect with the squad, and wear the iconic iron-shield skull logo with pride.",
+    items: [
+     { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/" },
+     { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/" },
+     { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", image: "/" },
+     { name: "CAN LID", price: "$4.00", tag: "CAN LID", images: ["/", "/"] },
+     { name: "CLOCK", price: "$40.00", tag:  "WALL CLOCK", images: ["/", "/"] },
   ],
 },
 ];
