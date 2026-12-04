@@ -266,11 +266,10 @@ const teams = [
   logo: "/Oath logo.png",
   color: "#57b3a6",
   socials: [
-    { label: "Instagram", icon: "/insta.png", href: "https://instagram.com" },
-    { label: "X", icon: "/twitter icon.png", href: "https://x.com" },
-    { label: "TikTok", icon: "/", href: "https://tiktok.com" },
-    { label: "Youtube", icon: "/", href: "https://youtube.com" },
-    { label: "Discord", icon: "/discord.png", href: "https://discord.gg" },
+    { label: "X", icon: "/twitter icon.png", href: "https://x.com/TaketheOathGG" },
+    { label: "TikTok", icon: "/", href: "https://www.tiktok.com/@oathinc" },
+    { label: "Youtube", icon: "/", href: "https://www.youtube.com/@TakeTheOathGG" },
+    { label: "Discord", icon: "/discord.png", href: "https://discord.gg/E5xk8CK4zB" },
   ],
   description: "Welcome to the official home of Oath INC., a competitive esports and content creation organization built on Integrity, Passion, and Dedication. From dominant Call of Duty and CS2 rosters to iRacing podium finishes and top-tier creators, Oath fosters a people-first community driven by relentless effort. Explore our exclusive collection, connect with the squad, and take the Oath.",
   items: [
