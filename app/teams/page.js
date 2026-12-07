@@ -276,7 +276,7 @@ const teams = [
     { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/Oath Keychain front.png" },
     { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/" },
     { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", images: ["/Oath Coaster Front.png", "/Oath Coaster Side.png"] },
-    { name: "CAN LID", price: "$4.00", tag: "CAN LID", images: ["/", "/"] },
+    { name: "CAN LID", price: "$4.00", tag: "CAN LID", images: ["/", "/", "/"] },
     { name: "CLOCK", price: "$40.00", tag: "WALL CLOCK", images: ["/", "/"] },
   ],
 },
