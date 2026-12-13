@@ -280,6 +280,19 @@ const teams = [
     { name: "CLOCK", price: "$40.00", tag: "WALL CLOCK", images: ["/", "/"] },
   ],
 },
+{
+  id: "TLS",
+  name: "Tralysis Esports",
+  logo: "/Tralysis_Logo.png",
+  color: "#57b3a6",
+  socials: [
+    { label: "X", icon: "/twitter icon.png", href: "https://x.com/tralysis" },
+  ],
+  description: "",
+  items: [
+    { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", images: ["/TRALYSIS-keychain-front.png", "/TRALYSIS-keychain-side.png"] },
+  ],
+},
 ];
 
 const tagColors = {
