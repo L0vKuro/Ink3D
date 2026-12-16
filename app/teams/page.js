@@ -290,7 +290,7 @@ const teams = [
   ],
   description: "",
   items: [
-    { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", images: ["/TRALYSIS-keychain-front.png", "/TRALYSIS-keychain-side.png"] },
+    { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", images: ["/Tralysis-keychain.jpg" },
   ],
 },
 ];
