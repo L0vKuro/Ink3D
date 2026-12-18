@@ -25,7 +25,7 @@ const teams = [
     description: "OvertakeSector is built on precision, discipline, and results. The crosshair-and-star logo represents the team's mindset: lock on, take the lead, and never back down. This exclusive INK3D collection features OvertakeSector's signature Crimson Red, Onyx Grey, and Obsidian Fog colors. From keychains and lightboxes to coasters and more, every item reflects the same identity fans see on stream.",
     items: [
       { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/Overtake Keychain.png" },
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX" },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX" },
       { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER" },
       { name: "CUBAN NECKLACE", price: "$35.00", tag: "NECKLACE" },
       { name: "WALL ART", price: "$20.00", tag: "WALL ART" },
@@ -40,7 +40,7 @@ const teams = [
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/Atlsect" },
     items: [
      { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/atlantis-keychain.png" },
-     { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/atlantis-lightbox.png" },
+     { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/atlantis-lightbox.png" },
     ],
   },
   {
@@ -67,7 +67,7 @@ const teams = [
     description:"Welcome to the official home of EYM, a competitive gaming brand built for the relentless. Rooted deep in the esports scene, EYM represents grit, tactical dominance, and a unified community of gamers who play to win. Explore our exclusive lineups, connect with the squad, and wear the iconic iron-shield skull logo with pride.",
     items: [
      { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/eym-keychain.png" },
-     { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/eym lightbox 1.jpg" },
+     { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/eym lightbox 1.jpg" },
      { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", image: "/eym coaster.jpg" },
      { name: "CAN LID", price: "$4.00", tag: "CAN LID", images: ["/EYM Can Lid Fornt.png", "/EYM Can Lid Back.png"] },
      { name: "CLOCK", price: "$40.00", tag:  "WALL CLOCK", images: ["/EYM Clock Front.png", "/EYM Clock Back.png"] },
@@ -80,7 +80,7 @@ const teams = [
     color: "#ffd60a",
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/GodSlayersGG" },
     items: [
-     { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/godlayers-lightbox.png" },
+     { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/godlayers-lightbox.png" },
      { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", image: "/godlayers-coasterset_of_4.png" },
      { name: "WALL ART", price: "$20.00", tag: "WALL ART", image: "/godlayers-wall_art.png" },
      { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/godlayers-key_chain.png" },
@@ -106,7 +106,7 @@ const teams = [
       { name: "CUBAN NECKLACE", price: "$35.00", tag: "NECKLACE", image: "/reignabove-cuban.png" },
       { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", image: "/reignabove_coasters.png" },
       { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/reignabove-keychain.png" },
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/reignabove-lightbox.png" },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/reignabove-lightbox.png" },
     ],
   },
   {
@@ -118,7 +118,7 @@ const teams = [
     items: [
       { name: "CUBAN NECKLACE", price: "$35.00", tag: "NECKLACE", image: "/Shinto_Gaming_Club-Cuban_Necklace.png" },
       { name: "FIDGET TOY", price: "$8.00", tag: "FIDGET", image: "/Shinto_Gaming_Club-Fidget_toy.png" },
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/Shinto_Gaming_Club-lightbox.png" },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/Shinto_Gaming_Club-lightbox.png" },
       { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", image: "/Shinto_Gaming_Club-_coaster_set.png" },
     ],
   },
@@ -129,7 +129,7 @@ const teams = [
     color: "#ff006e",
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/TeamUpNxt" },
     items: [
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/upnext-lightbox.png" },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/upnext-lightbox.png" },
     ],
   },
   {
@@ -140,7 +140,7 @@ const teams = [
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/_vaultix" },
     items: [
       { name: "WALL ART", price: "$20.00", tag: "WALL ART", image: "/vaultix-wallart.png" },
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/vaultix-lightbox.png" },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/vaultix-lightbox.png" },
       { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", image: "/vaultix-coaster.png" },
       { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/vaultix-keychain.png" },
     ],
@@ -153,7 +153,7 @@ const teams = [
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/VeriphyGG" },
     items: [
       { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/veriphy-keychain.png" },
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/veriphy-lightbox1.avif" },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/veriphy-lightbox1.avif" },
     ],
   },
   {
@@ -163,7 +163,7 @@ const teams = [
     color: "#e63946",
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/WhiteLeopardGG" },
     items: [
-       { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/whiteleopard-lightbox.png" },
+       { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/whiteleopard-lightbox.png" },
     ],
   },
   {
@@ -185,7 +185,7 @@ const teams = [
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/7VENCLUB" },
     items: [
       { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/7ven keychain.png" },
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX" },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX" },
       { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", images: ["/7vencosterfront.png", "/7vencoasterside.png", "/7vencoasterright.png"] },
     ],
   },
@@ -197,7 +197,7 @@ const teams = [
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/PRSGamingGG" },
     items: [
       { name: "WALL ART", price: "$39.99", tag: "WALL ART" },
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX" },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX" },
       { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN" },
     ],
   },
@@ -209,7 +209,7 @@ const teams = [
     social: { label: "X", icon: "/twitter logo.png", href: "https://x.com/RejectsNA" },
     items: [
       { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", images: ["/Rejects Keychain.jpg", "/rejects2.jpg"] },
-      { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", images: ["/rejects light.png", "/rejects light side.png"] },
+      { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", images: ["/rejects light.png", "/rejects light side.png"] },
     ],
   },
   {
@@ -236,7 +236,7 @@ const teams = [
   ],
   items: [
     { name: "WALL ART", price: "$20.00", tag: "WALL ART", image: "/coming soon.jpg" },
-    { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", images: ["/nxt lightbox front.png", "/nxt lightbox back.png"] },
+    { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", images: ["/nxt lightbox front.png", "/nxt lightbox back.png"] },
     { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", images: ["/nxt coaster front.png", "/nxt coaster side.png"] },
     { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/nxt keychain front.png" },
     { name: "CUBAN NECKLACE", price: "$35.00", tag: "NECKLACE", image: "/nxt hype chain.png" },
@@ -255,7 +255,7 @@ const teams = [
     },
   ],
   items: [
-    { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", images: ["/Onsight Lightbox Front.png", "/Onsight Lightbox back.png"] },
+    { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", images: ["/Onsight Lightbox Front.png", "/Onsight Lightbox back.png"] },
     { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", images: ["/Onsight Coaster front.png", "/Onsight Coaster side.png"] },
     { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/Onsight Keychain Front.png" },
   ],
@@ -274,7 +274,7 @@ const teams = [
   description: "Welcome to the official home of Oath INC., a competitive esports and content creation organization built on Integrity, Passion, and Dedication. From dominant Call of Duty and CS2 rosters to iRacing podium finishes and top-tier creators, Oath fosters a people-first community driven by relentless effort. Explore our exclusive collection, connect with the squad, and take the Oath.",
   items: [
     { name: "KEYCHAIN", price: "$5.00", tag: "KEYCHAIN", image: "/Oath Keychain front.png" },
-    { name: "LIGHTBOX", price: "$40.00", tag: "LIGHTBOX", image: "/" },
+    { name: "LIGHTBOX", price: "$45.00", tag: "LIGHTBOX", image: "/" },
     { name: "COASTER SET OF 4", price: "$15.00", tag: "COASTER", images: ["/Oath Coaster Front.png", "/Oath Coaster Side.png"] },
     { name: "CAN LID", price: "$4.00", tag: "CAN LID", images: ["/Oath-lid-front.png", "/Oath-lid-side.png", "/Oath-lid-back.png"] },
     { name: "CLOCK", price: "$40.00", tag: "WALL CLOCK", images: ["/", "/"] },
